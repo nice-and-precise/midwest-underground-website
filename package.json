@@ -84,7 +84,7 @@
     "@types/react-dom": "^18",
     "@vitest/coverage-v8": "^4.0.14",
     "@vitest/ui": "^4.0.13",
-    "autoprefixer": "^10.4.22",
+    "autoprefixer": "^10.4.23",
     "eslint": "^9",
     "eslint-config-next": "16.0.5",
     "msw": "^2.12.3",
